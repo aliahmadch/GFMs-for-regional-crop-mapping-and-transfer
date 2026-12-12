@@ -1,0 +1,36 @@
+panel,set,class,aci_codes,count
+a,PEI training,Potatoes,177,1067700
+a,PEI training,Pasture and forages,122,2160325
+a,PEI training,Barley,133,783957
+a,PEI training,Corn for grain,147,263087
+a,PEI training,Wheat,140;145;146,207456
+a,PEI test,Potatoes,177,79352
+a,PEI test,Pasture and forages,122,173383
+a,PEI test,Barley,133,56664
+a,PEI test,Corn for grain,147,17747
+a,PEI test,Wheat,140;145;146,23892
+a,NB windows,Potatoes,177,914
+a,NB windows,Pasture and forages,122,498744
+a,NB windows,Barley,133,1263
+a,NB windows,Corn for grain,147,23844
+a,NB windows,Wheat,140;145;146,639
+a,ON windows,Potatoes,177,91807
+a,ON windows,Pasture and forages,122,1671440
+a,ON windows,Barley,133,137360
+a,ON windows,Corn for grain,147,681933
+a,ON windows,Wheat,140;145;146,461055
+b,PEI,Potatoes,177,559
+b,PEI,Pasture and forages,122,662
+b,PEI,Barley,133,423
+b,PEI,Corn for grain,147,156
+b,PEI,Wheat,140;145;146,137
+b,NB,Potatoes,177,0
+b,NB,Pasture and forages,122,1224
+b,NB,Barley,133,9
+b,NB,Corn for grain,147,189
+b,NB,Wheat,140;145;146,0
+b,ON,Potatoes,177,20
+b,ON,Pasture and forages,122,39
+b,ON,Barley,133,5
+b,ON,Corn for grain,147,26
+b,ON,Wheat,140;145;146,21

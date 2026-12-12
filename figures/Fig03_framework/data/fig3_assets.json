@@ -1,0 +1,89 @@
+{
+  "sources": {
+    "window_NB_A": "Figures/Fig1/data/fig1_b_s2_2020.tif",
+    "window_NB_B": "Figures/Fig1/data/fig1_b_s2_2020.tif",
+    "window_ON_A": "Figures/Fig1/data/fig1_c_s2_2020.tif",
+    "window_ON_B": "Figures/Fig1/data/fig1_c_s2_2020.tif",
+    "s2_tiles": "crop_fm_testAOI_v2/PEI_fm_stack_2020-0000000000-0000000000.tif, PEI_fm_stack_2020-0000000000-0000002048.tif, PEI_fm_stack_2020-0000000000-0000004096.tif, PEI_fm_stack_2020-0000002048-0000000000.tif, PEI_fm_stack_2020-0000002048-0000002048.tif, PEI_fm_stack_2020-0000002048-0000004096.tif",
+    "pei_backdrop": "crop_fm_testAOI_v2 PEI tiles, 24 Jul composite (B4,B3,B2), 120 m mean",
+    "locator": "Figures/Fig1/data/fig1_a_modis_2020.tif + fig1_adm.geojson",
+    "field_points": {
+      "PEI": "Archive/Data/Ground Truth Data/PEI_ground_truth_2020_features_FULL (1).csv",
+      "NB": "Archive/Data/Ground Truth Data/NB_ground_truth_2020_points.csv",
+      "ON": "Archive/Data/Ground Truth Data/ON_ground_truth_2020_points.csv"
+    }
+  },
+  "counts": {
+    "pei_patches": {
+      "PEI": 437,
+      "training": 217,
+      "validation": 33,
+      "test": 111,
+      "buffer": 76
+    },
+    "cut_eastings_val_test": [
+      2386560.0,
+      2411040.0
+    ],
+    "field_PEI": {
+      "rows": 1937,
+      "by_class_idx": {
+        "0": 559,
+        "1": 662,
+        "2": 423,
+        "3": 156,
+        "4": 137
+      }
+    },
+    "field_NB": {
+      "rows": 1422,
+      "by_class_idx": {
+        "1": 1224,
+        "2": 9,
+        "3": 189
+      }
+    },
+    "field_ON": {
+      "rows": 111,
+      "by_class_idx": {
+        "0": 20,
+        "1": 39,
+        "2": 5,
+        "3": 26,
+        "4": 21
+      }
+    }
+  },
+  "sample": {
+    "optical": "crop_fm_testAOI_v2/PEI_fm_stack_2020-0000000000-0000002048.tif",
+    "embedding": "crop_ae_testAOI_v2/PEI_ae_emb_2020-0000000000-0000002048.tif",
+    "row": 1792,
+    "col": 0,
+    "bounds_epsg3979": [
+      2332800.0,
+      306360.0,
+      2339520.0,
+      313080.0
+    ],
+    "s2_shared_stretch_2_98": [
+      209.5,
+      1882.5
+    ],
+    "ae_pc_variance_share": [
+      0.30902282530249114,
+      0.16424006053481094,
+      0.14058667624737162
+    ],
+    "aci_pixels_by_class": {
+      "0": 10300,
+      "1": 14394,
+      "2": 7225,
+      "3": 1623,
+      "4": 3855,
+      "255": 12779
+    },
+    "split_group": [
+      "training"
+    ]
+  }
+}

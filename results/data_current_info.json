@@ -1,0 +1,11 @@
+{
+  "active_protocol": "v5",
+  "models": 12,
+  "conditions": 7,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "rows": 252
+}

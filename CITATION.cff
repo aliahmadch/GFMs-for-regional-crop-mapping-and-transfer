@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper. The full reference will be added when it is published."
+title: "Earth observation foundation models for cross-regional crop-type mapping in Canada: code and results"
+type: software
+license: MIT
+repository-code: "https://github.com/aliahmadch/GFMs-for-regional-crop-mapping-and-transfer"
+authors:
+  - family-names: Ahmad
+    given-names: Ali
+    affiliation: "University of Prince Edward Island"
+  - family-names: Mahdi
+    given-names: Muhammad
+    affiliation: "National University of Sciences and Technology (NUST)"

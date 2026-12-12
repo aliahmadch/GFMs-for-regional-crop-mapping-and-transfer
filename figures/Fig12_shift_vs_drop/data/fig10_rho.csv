@@ -1,0 +1,41 @@
+block,key,label,predictor,outcome,rho,lo95,hi95,p_perm,n
+pooled,all_recall,"All units, recall",structure_loss,recall_drop,0.8270676691729323,0.5944850907620818,0.9198199720298272,9.999000099990002e-05,20
+pooled,all_recall,"All units, recall",offset,recall_drop,0.31879699248120297,-0.2826805199821584,0.7355623100303952,0.1715828417158284,20
+pooled,all_f1,"All units, F1",structure_loss,f1_drop,0.7819548872180451,0.5267175572519084,0.9072948328267477,9.999000099990002e-05,20
+pooled,all_f1,"All units, F1",offset,f1_drop,0.23759398496240602,-0.3399511870783601,0.6610745517826327,0.31086891310868914,20
+pooled,on,Ontario,structure_loss,recall_drop,0.709090909090909,0.045751633986928095,0.9607843137254901,0.026297370262973702,10
+pooled,on,Ontario,offset,recall_drop,0.04242424242424241,-0.95,0.767741935483871,0.9242075792420757,10
+pooled,nb,New Brunswick,structure_loss,recall_drop,0.9393939393939393,0.6625,1.0,0.00029997000299970003,10
+pooled,nb,New Brunswick,offset,recall_drop,0.7696969696969697,0.15,0.9874213836477987,0.012798720127987202,10
+pooled,big,"Crops ≥ 20,000 px",structure_loss,recall_drop,0.7714285714285714,0.4431943645053927,0.892857142857143,0.0012998700129987,14
+pooled,big,"Crops ≥ 20,000 px",offset,recall_drop,0.6043956043956044,-0.07601347293401654,0.914027149321267,0.024797520247975203,14
+pooled,s2,Sentinel-2 space,structure_loss,recall_drop,0.7696969696969697,0.2704402515723271,0.9629629629629629,0.013098690130986902,10
+pooled,s2,Sentinel-2 space,offset,recall_drop,0.4787878787878787,-0.22312591866731982,0.9617894864145773,0.17098290170982902,10
+pooled,ae,AlphaEarth space,structure_loss,recall_drop,0.8787878787878788,0.5279503105590063,1.0,0.001999800019998,10
+pooled,ae,AlphaEarth space,offset,recall_drop,0.04242424242424241,-0.9245283018867925,0.6226598872825286,0.916108389161084,10
+pooled,change,Change S2 → AlphaEarth,structure_loss,recall_drop,0.7212121212121211,0.10389610389610389,0.9876543209876544,0.0230976902309769,10
+pooled,change,Change S2 → AlphaEarth,offset,recall_drop,-0.16363636363636364,-0.8039215686274508,0.6352201257861636,0.654934506549345,10
+model,AlphaEarth + RF,AlphaEarth + RF,structure_loss,recall_drop,0.8545454545454544,,,,10
+model,AlphaEarth + RF,AlphaEarth + RF,offset,recall_drop,0.06666666666666665,,,,10
+model,AlphaEarth + U-Net head,AlphaEarth + U-Net head,structure_loss,recall_drop,0.9151515151515152,,,,10
+model,AlphaEarth + U-Net head,AlphaEarth + U-Net head,offset,recall_drop,0.0303030303030303,,,,10
+model,AlphaEarth + XGBoost,AlphaEarth + XGBoost,structure_loss,recall_drop,0.8545454545454544,,,,10
+model,AlphaEarth + XGBoost,AlphaEarth + XGBoost,offset,recall_drop,0.0303030303030303,,,,10
+model,Prithvi (fine-tuned),Prithvi (fine-tuned),structure_loss,recall_drop,0.5151515151515151,,,,10
+model,Prithvi (fine-tuned),Prithvi (fine-tuned),offset,recall_drop,0.4545454545454545,,,,10
+model,Prithvi (frozen),Prithvi (frozen),structure_loss,recall_drop,0.6484848484848483,,,,10
+model,Prithvi (frozen),Prithvi (frozen),offset,recall_drop,0.4545454545454545,,,,10
+model,S2 + RF,S2 + RF,structure_loss,recall_drop,0.7454545454545454,,,,10
+model,S2 + RF,S2 + RF,offset,recall_drop,0.6242424242424242,,,,10
+model,S2 + XGBoost,S2 + XGBoost,structure_loss,recall_drop,0.6727272727272726,,,,10
+model,S2 + XGBoost,S2 + XGBoost,offset,recall_drop,0.5515151515151515,,,,10
+model,SegFormer-B0,SegFormer-B0,structure_loss,recall_drop,0.709090909090909,,,,10
+model,SegFormer-B0,SegFormer-B0,offset,recall_drop,0.6848484848484848,,,,10
+model,TerraMind (frozen),TerraMind (frozen),structure_loss,recall_drop,0.6606060606060605,,,,10
+model,TerraMind (frozen),TerraMind (frozen),offset,recall_drop,0.28484848484848485,,,,10
+model,U-Net,U-Net,structure_loss,recall_drop,0.8181818181818182,,,,10
+model,U-Net,U-Net,offset,recall_drop,0.5757575757575757,,,,10
+model,U-Net control (1 step),U-Net control (1 step),structure_loss,recall_drop,0.6,,,,10
+model,U-Net control (1 step),U-Net control (1 step),offset,recall_drop,0.06666666666666665,,,,10
+model,U-Net control (4 steps),U-Net control (4 steps),structure_loss,recall_drop,0.8666666666666665,,,,10
+model,U-Net control (4 steps),U-Net control (4 steps),offset,recall_drop,0.5636363636363636,,,,10
